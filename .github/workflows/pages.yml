@@ -23,12 +23,17 @@ jobs:
     steps:
       - name: Descargar archivos
         uses: actions/checkout@v4
+
       - name: Configurar Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
       - name: Preparar FITZEDD
         uses: actions/upload-pages-artifact@v3
         with:
           path: www
+
       - name: Publicar
         id: deployment
         uses: actions/deploy-pages@v4
