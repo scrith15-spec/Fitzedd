@@ -1,0 +1,8 @@
+{
+  "appId": "com.fitzedd.app",
+  "appName": "FITZEDD",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

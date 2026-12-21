@@ -1,0 +1,12 @@
+{
+  "name": "FITZEDD — Fitness Tracker",
+  "short_name": "FITZEDD",
+  "description": "Seguimiento personal de alimentación, entrenamiento y progreso semanal.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0e12",
+  "theme_color": "#0b0e12",
+  "icons": []
+}
