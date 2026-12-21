@@ -1,29 +1,30 @@
-FITZEDD — paquete listo para compilación en la nube desde tu Samsung
+FITZEDD v2 — ACTUALIZACIÓN
 
-IMPORTANTE:
-Este ZIP NO es el APK. Contiene el proyecto web y un flujo de GitHub Actions
-que solicita a un servidor Linux crear el proyecto Android y compilar el APK.
+Incluye:
+- Unidades kg/lb con conversión automática.
+- Campos editables para carga, repeticiones, número de series y RIR.
+- Fecha y notas por entrenamiento.
+- Edición y borrado de registros de entrenamiento.
+- Vistas de progreso por día, semana y mes.
+- Gráfica de peso y gráfica de rendimiento por ejercicio.
+- Historial filtrable por día, semana o mes.
+- Consejos semanales basados en principios generales de entrenamiento y en los datos registrados.
+- Apartado de preguntas para asesoría; incluye respuestas locales generales.
 
-PASOS GENERALES DESDE EL TELÉFONO:
-1. Crea una cuenta gratuita en GitHub si no tienes una.
-2. Crea un repositorio nuevo llamado fitzedd (puede ser privado).
-3. Sube el CONTENIDO de esta carpeta al repositorio, conservando las carpetas:
-   - www/
-   - .github/workflows/android-apk.yml
-   - package.json
-   - capacitor.config.json
-4. Abre la pestaña Actions del repositorio.
-5. Acepta habilitar GitHub Actions si GitHub lo solicita.
-6. En "Build FITZEDD APK", pulsa "Run workflow".
-7. Espera a que termine en verde.
-8. Abre la ejecución completada y descarga el artefacto "FITZEDD-APK".
-9. Descomprime el artefacto descargado; dentro estará app-debug.apk.
-10. Abre el APK en tu Samsung y permite instalar desde esa fuente cuando Android lo solicite.
+IMPORTANTE SOBRE CHATGPT:
+La conexión real a ChatGPT todavía requiere configurar un backend seguro con una API key protegida en el servidor. No introduzcas claves API en la app o en GitHub Pages. En Asesoría IA puedes configurar la URL de un backend que ya controles; sin ella funcionará el asesor local de reglas generales.
 
-NOTAS:
-- La compilación se hace en los servidores de GitHub, no en tu celular.
-- Necesitas conexión a Internet y una cuenta de GitHub.
-- No necesitas Google Play ni cuenta de Google para este método.
-- No compartas contraseñas ni tokens con nadie.
-- El APK debug sirve para instalar y probar directamente; no es una publicación de Play Store.
-- La aplicación guarda datos localmente. Exporta respaldo antes de desinstalarla.
+ACTUALIZAR LA APP WEB EXISTENTE:
+1. Abre tu Codespace del repositorio Fitzedd.
+2. Sustituye el contenido de www/index.html por el archivo index.html de esta carpeta.
+3. Sustituye www/sw.js por el de esta carpeta.
+4. En la terminal ejecuta:
+   git add -A
+   git commit -m "Actualizar FITZEDD v2"
+   git push
+5. Espera a que termine la publicación de GitHub Pages.
+6. En el Samsung abre FITZEDD y recarga la página. Si sigue mostrando la versión anterior, cierra la app y vuelve a abrirla; el service worker usa ahora caché fitzedd-v2.
+
+Los registros anteriores se conservan porque la app mantiene la misma clave de almacenamiento local fitzedd_v1. Aun así, exporta un respaldo desde Datos antes de actualizar.
+
+Para generar el APK, el workflow Build FITZEDD APK debe terminar en verde en GitHub Actions. El APK se descarga desde Artifacts.
