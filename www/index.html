@@ -15,6 +15,45 @@ input,select,textarea{width:100%;min-width:0;background:#0d1218;color:var(--txt)
 .list{display:flex;flex-direction:column;gap:8px}.item{background:#0d1319;border:1px solid var(--line);border-radius:12px;padding:11px;display:flex;justify-content:space-between;align-items:center;gap:8px}.item strong{font-size:13px;display:block}.item small{font-size:11px;color:var(--muted)}.item .actions{display:flex;gap:5px}.item .actions button{padding:7px 9px;font-size:11px}.empty{padding:24px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:12px;font-size:13px}
 .muscles{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.muscles button{padding:10px 4px;font-size:12px}.muscles button.sel{border-color:var(--lime);color:var(--lime);background:#29391a}.period.active{border-color:var(--lime);color:var(--lime);background:#29391a}.step{display:grid;grid-template-columns:38px 1fr 38px;gap:6px;align-items:center}.step button{font-size:20px;padding:7px}.step output{text-align:center;font-size:20px;font-weight:850}.watermark{position:fixed;right:10px;bottom:8px;z-index:0;color:#a9e83b1c;font-weight:1000;letter-spacing:3px;font-size:17px;pointer-events:none;transform:rotate(-8deg)}canvas{width:100%;height:210px;display:block}.foot{color:var(--muted);font-size:10px;text-align:center;margin-top:18px}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;background:var(--lime);color:#101708;padding:11px 16px;border-radius:12px;font-weight:800;transition:.2s;z-index:9}.toast.show{opacity:1;transform:translate(-50%,0)}
 @media(max-width:620px){header{padding-top:14px}.grid{grid-template-columns:1fr}.wide{grid-column:auto}.card{padding:14px}.stats{gap:6px}.stat{padding:9px}.stat b{font-size:18px}.muscles{grid-template-columns:repeat(3,1fr)}}
+
+/* FITZEDD V6 — tarjeta de identidad y rendimiento */
+.rank-hero{position:relative;isolation:isolate;overflow:hidden;padding:19px;border-radius:38px 22px 42px 25px;background:linear-gradient(135deg,#171b1b 0%,#0d1112 58%,#171b0c 100%);border:1px solid #5b5a2c;box-shadow:0 12px 34px #0008,0 0 24px #d6aa1b22}
+.rank-hero:before{content:"";position:absolute;z-index:-1;inset:-2px;background:radial-gradient(ellipse at 8% 4%,#e8bb2b22,transparent 35%),radial-gradient(ellipse at 100% 100%,#b5f23d18,transparent 38%);pointer-events:none}
+.rank-hero:after{content:"";position:absolute;z-index:-1;left:-12%;right:-8%;top:0;height:7px;border-radius:50%;background:linear-gradient(90deg,transparent,#e9bd37,#b5f23d,transparent);filter:blur(1px);transform:rotate(-3deg)}
+.rank-top{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:11px;align-items:center}
+.rank-avatar{width:56px;height:56px;border-radius:23px 50% 40% 50%;display:grid;place-items:center;background:linear-gradient(145deg,#343a27,#101510);border:2px solid #d8ad34;box-shadow:0 0 18px #d8ad3444;font-size:26px}
+.rank-crest{display:inline-grid;place-items:center;width:31px;height:34px;margin-right:5px;vertical-align:middle;font-size:25px;filter:drop-shadow(0 3px 7px #d8ad3455)}
+.rank-name{font-size:22px;font-weight:900;line-height:1.1;margin:0 0 5px;overflow-wrap:anywhere}
+.rank-title{font-size:17px;font-weight:950;color:#f0c43b;letter-spacing:.4px}
+.rank-level{padding:8px 10px;border-radius:18px 12px 20px 12px;background:#ffffff0b;border:1px solid #ffffff26;text-align:center;font-size:10px;white-space:nowrap}
+.rank-level b{display:block;font-size:15px;color:#f2c943}
+.rank-progress-line{display:flex;align-items:center;gap:10px;margin:15px 2px 17px}
+.rank-track{height:11px;flex:1;border-radius:20px;background:#34383a;border:1px solid #55585a;overflow:hidden;transform:skewX(-12deg)}
+.rank-track span{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#ffe77c,#e4ad20,#b5f23d);box-shadow:0 0 12px #e4ad2099}
+.rank-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.rank-metric{min-width:0;padding:12px 10px 11px;text-align:left;border:1px solid #ffffff25;background:linear-gradient(145deg,#ffffff0d,#00000030);border-radius:23px 16px 26px 17px;cursor:pointer;color:inherit}
+.rank-metric:nth-child(2){border-radius:17px 26px 17px 25px}
+.rank-metric:nth-child(3){border-radius:26px 17px 24px 16px}
+.rank-metric:nth-child(4){border-radius:17px 25px 16px 25px}
+.rank-metric .ico{font-size:19px;color:#f2c438;display:inline-block;margin-right:6px}
+.rank-metric small{display:block;color:#aeb6b5;font-size:10px;line-height:1.2;min-height:13px;margin-top:5px}
+.rank-metric strong{display:block;font-size:16px;line-height:1.25;margin-top:4px;overflow-wrap:anywhere}
+.rank-metric em{display:block;font-size:10px;color:#a8e85a;font-style:normal;margin-top:4px}
+.macro-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px;padding:13px 10px;border-radius:29px 18px 34px 20px;background:#ffffff08;border:1px solid #ffffff1d}
+.macro-cell{min-width:0;text-align:center}
+.macro-cell .macro-icon{font-size:18px;color:#f0c43b}
+.macro-cell b{display:block;font-size:14px;margin-top:3px}
+.macro-cell small{color:#aeb6b5;font-size:10px}
+.macro-bar{height:6px;border-radius:9px;background:#34383a;margin:7px 4px 0;overflow:hidden}
+.macro-bar span{display:block;height:100%;background:#b5f23d;border-radius:9px}
+.rank-foot{display:flex;justify-content:space-between;gap:8px;margin-top:12px;color:#aeb6b5;font-size:10px}
+.rank-link{border:0;background:transparent;color:#f1ce57;font-size:11px;font-weight:800;padding:3px}
+.welcome-guide{border:1px solid #34402a;background:linear-gradient(130deg,#172019,#11171a);border-radius:25px 17px 28px 19px;padding:16px}
+.welcome-guide h3{margin:0 0 7px}.welcome-guide p{margin:5px 0}
+.welcome-steps{display:grid;gap:8px;margin-top:10px}
+.welcome-step{display:flex;gap:9px;align-items:flex-start;color:#dce4dc;font-size:12px}
+.welcome-step b{color:#b5f23d}
+@media(max-width:390px){.rank-hero{padding:14px;border-radius:29px 17px 33px 19px}.rank-top{grid-template-columns:48px minmax(0,1fr) auto;gap:8px}.rank-avatar{width:46px;height:46px;font-size:22px}.rank-name{font-size:19px}.rank-title{font-size:15px}.rank-level{padding:7px 6px;font-size:9px}.rank-metric{padding:10px 8px}.rank-metric strong{font-size:14px}}
 </style>
 </head>
 <body>
@@ -25,10 +64,44 @@ input,select,textarea{width:100%;min-width:0;background:#0d1218;color:var(--txt)
 </nav>
 <section id="home" class="page active">
 <div class="grid">
-<div class="card wide"><h2 id="welcome">Bienvenido a FITZEDD</h2><p class="hint">Tu panel de control. Registra tus datos para comenzar a medir tus cambios.</p><div class="stats"><div class="stat"><b id="homeWeight">—</b><span>PESO ACTUAL</span></div><div class="stat"><b id="homeCalories">0</b><span>KCALS HOY</span></div><div class="stat"><b id="homeSets">0</b><span>SERIES HOY</span></div></div></div>
-<div class="card"><h3>Último cambio de peso</h3><b id="homeDelta" style="font-size:24px">—</b><p class="hint">Comparado con tu pesaje anterior.</p></div>
-<div class="card"><h3>Objetivo diario</h3><b id="calorieProgress" style="font-size:24px">—</b><p class="hint">Calorías consumidas / objetivo.</p></div>
+<div class="card wide rank-hero" id="rankHero">
+<div class="rank-top">
+<div class="rank-avatar" id="rankAvatar">💪</div>
+<div style="min-width:0">
+<div class="rank-name" id="homeName">Tu perfil FITZEDD</div>
+<div><span class="rank-crest" id="rankCrest">🥇</span><span class="rank-title" id="homeRank">ORO III</span></div>
+<div class="hint" id="homeRankSub" style="margin:4px 0 0">Rango provisional de inicio</div>
+</div>
+<div class="rank-level"><b id="homeFP">— FP</b><span id="homeLevel">Evaluación pendiente</span></div>
+</div>
+<div class="rank-progress-line"><div class="rank-track"><span id="homeRankBar" style="width:0%"></span></div><strong id="homeRankPct" style="font-size:12px;color:#f0c43b">—</strong></div>
+<div class="rank-metrics">
+<button class="rank-metric" type="button" data-goto="training"><span class="ico">🏋️</span><small>Tonelaje acumulado</small><strong id="homeLoad">0 kg·reps</strong><em id="homeLoadDelta">Carga × reps × series</em></button>
+<button class="rank-metric" type="button" data-goto="progress"><span class="ico">⚖️</span><small>Peso corporal actual</small><strong id="homeWeight">—</strong><em id="homeDelta">Sin comparación</em></button>
+<button class="rank-metric" type="button" data-goto="food"><span class="ico">🔥</span><small>Calorías de hoy</small><strong id="homeCalories">0 / —</strong><em id="homeCalPct">Registra alimentos</em></button>
+<button class="rank-metric" type="button" data-goto="profile"><span class="ico">🎯</span><small>Objetivo de peso</small><strong id="homeGoal">Por definir</strong><em id="homeGoalGap">Configura tu meta</em></button>
+</div>
+<div class="macro-strip">
+<div class="macro-cell"><span class="macro-icon">◉</span><small>Proteínas</small><b id="homeProtein">0 g</b><div class="macro-bar"><span id="homeProteinBar" style="width:0%"></span></div></div>
+<div class="macro-cell"><span class="macro-icon">✳</span><small>Carbohidratos</small><b id="homeCarbs">0 g</b><div class="macro-bar"><span id="homeCarbsBar" style="width:0%"></span></div></div>
+<div class="macro-cell"><span class="macro-icon">💧</span><small>Grasas</small><b id="homeFat">0 g</b><div class="macro-bar"><span id="homeFatBar" style="width:0%"></span></div></div>
+</div>
+<div class="rank-foot"><span id="homeRankProgress">Completa tus registros para iniciar la evaluación.</span><button class="rank-link" type="button" data-goto="progress">VER PROGRESO ↗</button></div>
+</div>
+<div class="card wide welcome-guide" id="welcomeGuide">
+<h3>¡Bienvenido a FITZEDD!</h3>
+<p class="hint">Tu progreso se construye con datos reales. Empieza por estos pasos:</p>
+<div class="welcome-steps">
+<div class="welcome-step"><b>01</b><span><strong>Completa tu perfil.</strong> Edad, altura, peso y objetivo.</span></div>
+<div class="welcome-step"><b>02</b><span><strong>Registra tus sesiones.</strong> Ejercicios, carga, series, repeticiones y RIR.</span></div>
+<div class="welcome-step"><b>03</b><span><strong>Registra tu alimentación y pesajes.</strong> Observa tendencias, no un solo día.</span></div>
+<div class="welcome-step"><b>04</b><span><strong>Consulta Progreso y Coach.</strong> Revisa historial y recomendaciones.</span></div>
+</div>
+<p class="hint" style="margin-top:12px">Rangos previstos: Oro → Platino → Diamante → Performance. Las divisiones son III, II y I. Tu rango se mostrará como provisional hasta validar el sistema de puntuación con suficientes datos.</p>
+</div>
 <div class="card wide"><h3>Tu actividad reciente</h3><div id="recent" class="list"><div class="empty">Aún no hay registros. Completa tu perfil y agrega tu primer registro.</div></div></div>
+<!-- Compatibilidad con los indicadores anteriores usados por el código existente -->
+<div hidden><span id="welcome"></span><span id="homeSets"></span><span id="calorieProgress"></span></div>
 </div></section>
 <section id="profile" class="page"><div class="grid">
 <div class="card wide"><h2>Mi perfil personal</h2><p class="hint">Estos datos se guardan solamente en este dispositivo.</p><div class="row"><div><label>Nombre</label><input id="pName" placeholder="Tu nombre"></div><div><label>Edad</label><input id="pAge" type="number" min="13" max="100" placeholder="Años"></div></div><div class="row"><div><label>Altura (cm)</label><input id="pHeight" type="number" min="100" max="230" placeholder="Ej. 170"></div><div><label>Unidad de peso</label><select id="weightUnit"><option value="kg">Kilogramos (kg)</option><option value="lb">Libras (lb)</option></select></div></div><div class="row"><div><label>Peso actual</label><input id="pWeight" type="number" min="30" max="660" step=".1" placeholder="Ej. 80"></div><div><label>Peso objetivo</label><input id="pGoal" type="number" min="30" max="660" step=".1" placeholder="Opcional"></div></div><div><label>Calorías objetivo (kcal)</label><input id="pCalories" type="number" min="500" max="7000" placeholder="Ej. 2000"></div><button class="btn primary" style="width:100%;margin-top:15px" id="saveProfile">Guardar perfil</button><div id="bmi" class="notice" style="display:none"></div></div>
@@ -70,7 +143,7 @@ function dateOf(s){return new Date((s||today())+'T12:00:00')}
 function dayRange(d){let x=dateOf(d),day=(x.getDay()+6)%7;x.setDate(x.getDate()-day);let a=x.toISOString().slice(0,10);x.setDate(x.getDate()+6);return [a,x.toISOString().slice(0,10)]}
 function inRange(d,a,b){return d>=a&&d<=b}
 function currentFoods(){return db.foods.filter(x=>x.date===today())}
-function nav(){document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===b.dataset.tab));if(b.dataset.tab==='progress')renderProgress();if(b.dataset.tab==='coach')$('weeklyAdvice').textContent=adviceText();if(b.dataset.tab==='home')renderHome()})}
+function nav(){document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>showPage(b.dataset.tab));document.querySelectorAll('[data-goto]').forEach(b=>b.onclick=()=>showPage(b.dataset.goto))}function showPage(id){document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('active',x.dataset.tab===id));document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===id));if(id==='progress')renderProgress();if(id==='coach')$('weeklyAdvice').textContent=adviceText();if(id==='home')renderHome()}
 function unit(){return db.profile.unit||'kg'}function toKg(v){return unit()==='lb'?v/2.2046226218:v}function fromKg(v){return unit()==='lb'?v*2.2046226218:v}function fmtWeight(kg){return fromKg(kg).toFixed(1)+' '+unit()}let uiUnit='kg';function profileUI(){let p=db.profile;uiUnit=p.unit||'kg';$('pName').value=p.name||'';$('pAge').value=p.age||'';$('pHeight').value=p.height||'';$('weightUnit').value=p.unit||'kg';$('pWeight').value=p.weight?Number(fromKg(p.weight).toFixed(1)):'';$('pGoal').value=p.goal?Number(fromKg(p.goal).toFixed(1)):'';$('pCalories').value=p.calories||'';$('weighUnitLabel').textContent=unit();$('trainUnitLabel').textContent=unit();updateBMI()}
 function updateBMI(){let h=Number($('pHeight').value)/100,w=Number($('pWeight').value);if($('weightUnit')?.value==='lb')w/=2.2046226218;if(h>0&&w>0){$('bmi').style.display='block';$('bmi').textContent='IMC estimado: '+(w/(h*h)).toFixed(1)+' · Es solo una referencia general, no un diagnóstico.'}else $('bmi').style.display='none'}
 $('saveProfile').onclick=()=>{let oldUnit=unit(),newUnit=$('weightUnit').value;let enteredWeight=+$('pWeight').value||0,enteredGoal=+$('pGoal').value||0;db.profile={...db.profile,name:$('pName').value.trim(),age:+$('pAge').value||'',height:+$('pHeight').value||'',unit:newUnit,weight:enteredWeight?(newUnit==='lb'?enteredWeight/2.2046226218:enteredWeight):'',goal:enteredGoal?(newUnit==='lb'?enteredGoal/2.2046226218:enteredGoal):'',calories:+$('pCalories').value||''};save();if(db.profile.weight&&!db.weights.length)db.weights.push({date:today(),kg:db.profile.weight});save();profileUI();renderAll();toast('Perfil guardado')};
@@ -83,7 +156,17 @@ function muscleUI(){$('muscleBtns').innerHTML=Object.keys(groups).map(g=>`<butto
 function exerciseUI(){$('exercise').innerHTML=groups[group].map(x=>`<option>${x}</option>`).join('')}
 $('saveSet').onclick=()=>{let ex=$('exercise').value,entered=+$('wInput').value,reps=+$('rInput').value,series=+$('setsInput').value,effort=+$('iInput').value,date=$('setDate').value;if(!Number.isFinite(entered)||entered<0||!(reps>=1&&reps<=100)||!(series>=1&&series<=30)||!(effort>=0&&effort<=10)||!date)return toast('Revisa carga, reps, series, RIR y fecha');let kg=toKg(entered),prior=db.sets.filter(s=>s.exercise===ex&&s.group===group).at(-1),best=Math.max(0,...db.sets.filter(s=>s.exercise===ex&&s.group===group).map(s=>s.kg));let s={id:crypto.randomUUID?.()||String(Date.now()),date,group,exercise:ex,kg,reps,series,rir:effort,notes:$('setNotes').value.trim()};db.sets.push(s);save();let msg=kg>best?'🏆 Nueva carga máxima registrada.':prior&&(kg>prior.kg||(kg===prior.kg&&reps>prior.reps))?'🟢 Mejora respecto a tu registro anterior.':'Registro guardado. Evalúa también técnica y RIR antes de subir carga.';$('overload').style.display='block';$('overload').textContent=msg;$('setNotes').value='';renderAll();toast('Entrenamiento guardado')};
 function renderSets(){let s=db.sets.slice().sort((a,b)=>b.date.localeCompare(a.date)).slice(0,30);$('setList').innerHTML=s.length?s.map(x=>`<div class="item"><div><strong>${esc(x.exercise)} · ${fmtWeight(x.kg)} × ${x.reps} reps · ${x.series||1} series</strong><small>${x.group} · RIR ${x.rir} · ${x.date}${x.notes?' · '+esc(x.notes):''}</small></div><div class="actions"><button class="btn" data-editset="${x.id}">Editar</button><button class="btn danger" data-delset="${x.id}">Borrar</button></div></div>`).join(''):'<div class="empty">Aún no hay entrenamientos registrados.</div>';$('setList').querySelectorAll('[data-editset]').forEach(b=>b.onclick=()=>{let x=db.sets.find(z=>z.id===b.dataset.editset);if(!x)return;$('exercise').value=x.exercise;group=x.group;muscleUI();exerciseUI();$('exercise').value=x.exercise;$('wInput').value=Number(fromKg(x.kg).toFixed(1));$('rInput').value=x.reps;$('setsInput').value=x.series||1;$('iInput').value=x.rir;$('setDate').value=x.date;$('setNotes').value=x.notes||'';db.sets=db.sets.filter(z=>z.id!==x.id);save();toast('Edita los datos y vuelve a guardar')});$('setList').querySelectorAll('[data-delset]').forEach(b=>b.onclick=()=>{if(confirm('¿Borrar este registro?')){db.sets=db.sets.filter(z=>z.id!==b.dataset.delset);save();renderAll()}})}
-function renderHome(){let p=db.profile,foods=currentFoods(),k=foods.reduce((a,x)=>a+x.kcal,0),sets=db.sets.filter(s=>s.date===today()).length,ws=db.weights.slice().sort((a,b)=>a.date.localeCompare(b.date));$('welcome').textContent=p.name?'Hola, '+p.name+' 👋':'Bienvenido a FITZEDD';$('homeWeight').textContent=ws.length?fmtWeight(ws.at(-1).kg):'—';$('homeCalories').textContent=Math.round(k);$('homeSets').textContent=sets;let delta=ws.length>1?ws.at(-1).kg-ws.at(-2).kg:null;$('homeDelta').textContent=delta===null?'—':(delta>0?'+':'')+fromKg(delta).toFixed(1)+' '+unit();$('calorieProgress').textContent=p.calories?Math.round(k)+' / '+p.calories:'—';let recent=[...db.weights.slice(-2).map(x=>({t:'Pesaje: '+x.kg+' kg',d:x.date})),...db.foods.slice(-2).map(x=>({t:'Comida: '+x.name,d:x.date})),...db.sets.slice(-2).map(x=>({t:'Entrenamiento: '+x.exercise,d:x.date}))].sort((a,b)=>b.d.localeCompare(a.d)).slice(0,5);$('recent').innerHTML=recent.length?recent.map(x=>`<div class="item"><strong>${esc(x.t)}</strong><small>${x.d}</small></div>`).join(''):'<div class="empty">Tus registros aparecerán aquí.</div>'}
+function renderAll(){profileUI();renderFood();renderSets();renderHome()}
+function renderHome(){let p=db.profile,foods=currentFoods(),k=foods.reduce((a,x)=>a+(+x.kcal||0),0),protein=foods.reduce((a,x)=>a+(+x.protein||0),0),carbs=foods.reduce((a,x)=>a+(+x.carbs||0),0),fat=foods.reduce((a,x)=>a+(+x.fat||0),0),setsToday=db.sets.filter(s=>s.date===today()).length,ws=db.weights.slice().sort((a,b)=>a.date.localeCompare(b.date)),lastWeight=ws.length?ws.at(-1).kg:(p.weight||null),previousWeight=ws.length>1?ws.at(-2).kg:null,tonnage=db.sets.reduce((sum,x)=>sum+(+x.kg||0)*(+x.reps||0)*(+x.series||1),0),calGoal=+p.calories||0,goal=+p.goal||0;
+$('welcome').textContent=p.name?'Hola, '+p.name+' 👋':'Bienvenido a FITZEDD';$('homeName').textContent=p.name||'Tu perfil FITZEDD';$('rankAvatar').textContent=p.name?'💪':'👤';
+$('homeWeight').textContent=lastWeight===null?'—':fmtWeight(lastWeight);let delta=previousWeight===null?null:lastWeight-previousWeight;$('homeDelta').textContent=delta===null?'Sin comparación':(delta>0?'+':'')+fromKg(delta).toFixed(1)+' '+unit();
+$('homeCalories').textContent=Math.round(k).toLocaleString()+' / '+(calGoal?calGoal.toLocaleString():'—');$('homeCalPct').textContent=calGoal?Math.round(k/calGoal*100)+'% del objetivo':'Define tu objetivo calórico';$('homeGoal').textContent=goal?fmtWeight(goal):'Por definir';$('homeGoalGap').textContent=lastWeight===null||!goal?'Configura tu meta':(lastWeight>goal?(fromKg(lastWeight-goal).toFixed(1)+' '+unit()+' por alcanzar'):(fromKg(goal-lastWeight).toFixed(1)+' '+unit()+' para tu meta'));
+$('homeLoad').textContent=tonnage>=1000?(fromKg(tonnage)/1000).toFixed(2)+' mil '+unit()+'·reps':Math.round(fromKg(tonnage)).toLocaleString()+' '+unit()+'·reps';$('homeLoadDelta').textContent=db.sets.length+' registros · '+db.sets.reduce((n,x)=>n+(+x.series||1),0)+' series';
+$('homeProtein').textContent=Math.round(protein)+' g';$('homeCarbs').textContent=Math.round(carbs)+' g';$('homeFat').textContent=Math.round(fat)+' g';['Protein','Carbs','Fat'].forEach(k=>$('home'+k+'Bar').style.width='0%');
+$('homeSets').textContent=setsToday;$('calorieProgress').textContent=calGoal?Math.round(k)+' / '+calGoal:'—';
+$('homeRank').textContent='ORO III';$('homeFP').textContent='— FP';$('homeLevel').textContent='Rango provisional';$('homeRankSub').textContent='Rango inicial · evaluación pendiente';$('homeRankBar').style.width='0%';$('homeRankPct').textContent='—';$('homeRankProgress').textContent='El sistema de rangos se activará cuando se valide la puntuación con tus datos.';
+let recent=[...db.weights.slice(-2).map(x=>({t:'Pesaje: '+fmtWeight(x.kg),d:x.date})),...db.foods.slice(-2).map(x=>({t:'Comida: '+x.name,d:x.date})),...db.sets.slice(-2).map(x=>({t:'Entrenamiento: '+x.exercise,d:x.date}))].sort((a,b)=>b.d.localeCompare(a.d)).slice(0,5);$('recent').innerHTML=recent.length?recent.map(x=>`<div class="item"><strong>${esc(x.t)}</strong><small>${x.d}</small></div>`).join(''):'<div class="empty">Tus registros aparecerán aquí.</div>'}
+
 let activePeriod='week';
 function selectedRange(mode,date){let d=dateOf(date);if(mode==='day')return [date,date];if(mode==='month'){let a=new Date(d.getFullYear(),d.getMonth(),1),b=new Date(d.getFullYear(),d.getMonth()+1,0);return [a.toISOString().slice(0,10),b.toISOString().slice(0,10)]}return dayRange(date)}
 function renderProgress(){let d=$('weekDate').value||today(),[a,b]=selectedRange(activePeriod,d),w=db.weights.filter(x=>inRange(x.date,a,b)).sort((x,y)=>x.date.localeCompare(y.date)),food=db.foods.filter(x=>inRange(x.date,a,b)),sets=db.sets.filter(x=>inRange(x.date,a,b));let change=w.length>1?w.at(-1).kg-w[0].kg:null,days=new Set(food.map(x=>x.date)).size,avg=days?food.reduce((s,x)=>s+x.kcal,0)/days:0,totalSeries=sets.reduce((n,x)=>n+(x.series||1),0);$('weekWeight').textContent=change===null?(w.length?'1 pesaje':'—'):(change>0?'+':'')+fromKg(change).toFixed(1)+' '+unit();$('weekFood').textContent=avg?Math.round(avg):'0';$('weekSets').textContent=totalSeries;let pct=change!==null&&w[0].kg?Math.abs(change/w[0].kg*100):null;$('weekSummary').textContent=`Periodo ${a} a ${b}. `+(change===null?'Necesitas al menos dos pesajes en el periodo para calcular el cambio de peso.':`Cambio de peso: ${fromKg(change).toFixed(1)} ${unit()} (${pct.toFixed(2)}%). `)+`Entrenamientos: ${new Set(sets.map(x=>x.date)).size} días; ${totalSeries} series; ${sets.length} ejercicios registrados.`;let volume=sets.reduce((n,x)=>n+x.kg*x.reps*(x.series||1),0),best=sets.length?Math.max(...sets.map(x=>x.kg)):0;let rows=[['Pesajes registrados',w.length],['Comidas registradas',food.length],['Proteína total',Math.round(food.reduce((s,x)=>s+x.protein,0))+' g'],['Días de entrenamiento',new Set(sets.map(x=>x.date)).size],['Series totales',totalSeries],['Volumen de carga estimado',Math.round(fromKg(volume))+' '+unit()+'·reps'],['Carga máxima registrada',best?fmtWeight(best):'—']];$('weekComparison').innerHTML=rows.map(r=>`<div class="item"><strong>${r[0]}</strong><b>${r[1]}</b></div>`).join('');drawWeight();renderLiftChart();renderHistory()}
